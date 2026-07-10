@@ -34,8 +34,8 @@ class MyProject extends StatelessWidget {
         ),
         body: SafeArea(
           child: SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          child: Row(
+          scrollDirection: Axis.vertical,
+          child: Column(
             crossAxisAlignment:CrossAxisAlignment.start,
                 children:[
                 Container(
