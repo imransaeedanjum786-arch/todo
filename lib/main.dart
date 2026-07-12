@@ -2,11 +2,11 @@
 
 
 void main(){
-  runApp(const MyProject());
+  runApp(const MyApp());
 
 }
-class MyProject extends StatelessWidget {
-  const MyProject({super.key});
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -34,24 +34,30 @@ class MyProject extends StatelessWidget {
         ),
         body: SafeArea(
           child: SingleChildScrollView(
-          scrollDirection: Axis.vertical,
-          child: Column(
+          scrollDirection: Axis.horizontal,
+          child: Row(
             crossAxisAlignment:CrossAxisAlignment.start,
                 children:[
                 Container(
                   width:500,
                   height:1100,
+                
                   decoration:BoxDecoration(borderRadius: BorderRadius.circular(10),
-                  gradient: LinearGradient(colors: [Colors.pinkAccent,Colors.white,Colors.pink],),),
+                  gradient: LinearGradient(colors: [Colors.pinkAccent,Colors.white,Colors.pink],),
+                
+                              ),
+                 
+                
                   padding: EdgeInsets.all(30),
-                child: Column(
+                  child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text("What is Git?", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.black),),
-                    SizedBox(height: 10),
+                    SizedBox(width: 10),
+                  Image.asset("assets/image.jpg",width: 150,height: 150,),
                     ListTile(
                       leading: Icon(Icons.menu, color: Colors.black),
-             title: Text("Git is a distributed version control system that allows multiple developers to work on a project simultaneously. It tracks changes in source code during software development and enables collaboration among team members.\n",style: TextStyle(fontSize: 15, color: Colors.black),),
+                      title: Text("Git is a distributed version control system that allows multiple developers to work on a project simultaneously. It tracks changes in source code during software development and enables collaboration among team members.\n",style: TextStyle(fontSize: 15, color: Colors.black),),
                     ),
                     ListTile(
                       leading: Icon(Icons.menu, color: Colors.black),
@@ -65,13 +71,16 @@ class MyProject extends StatelessWidget {
                   width:500,
                   height:1100,
                   decoration:BoxDecoration(borderRadius: BorderRadius.circular(10),
-                  gradient: LinearGradient(colors: [Colors.pinkAccent,Colors.white,Colors.pink],),),
+           gradient: LinearGradient(colors: [Colors.pinkAccent,Colors.white,Colors.pink],),),
+
+                 
                   padding: EdgeInsets.all(30),
                   child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text("What is GitHub?", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.black),),
                     SizedBox(width: 10),
+                    Image.asset("assets/github.png",width: 150,height: 100,),
                     ListTile(
                       leading: Icon(Icons.menu, color: Colors.black),
                       title: Text("GitHub is a web-based platform that provides hosting for Git repositories. It allows developers to store their code, collaborate with others, and manage projects using Git version control. GitHub offers features like pull requests, issue tracking, and project management tools.\n",style: TextStyle(fontSize: 15, color: Colors.black),),
@@ -94,7 +103,8 @@ class MyProject extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text("How to use GitHub?", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.black),),
-                    SizedBox(height: 10),
+                    SizedBox(width: 10),
+                    Image.asset("assets/git.png",width: 150,height: 150,),
                     ListTile(
                       leading: Icon(Icons.menu, color: Colors.black),
                       title: Text("To use GitHub, you need to create an account and then create a new repository or clone an existing one. You can then make changes to your code, commit them, and push them to the remote repository.\n",style: TextStyle(fontSize: 15, color: Colors.black),),
@@ -118,7 +128,8 @@ class MyProject extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text("Why we use GitHub?", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.black),),
-                    SizedBox(height: 10),
+                    SizedBox(width: 10),
+                    Image.asset("assets/image.png",width: 150,height: 100,),
                     ListTile(
                       leading: Icon(Icons.menu, color: Colors.black),
                       title: Text("GitHub provides a centralized platform for developers to collaborate on projects, track changes, and manage code repositories. It allows for easy collaboration among team members, making it easier to work on complex projects and maintain code integrity.\n",style: TextStyle(fontSize: 15, color: Colors.black),),
@@ -128,18 +139,19 @@ class MyProject extends StatelessWidget {
                       title: Text("GitHub also provides features like issue tracking, project management tools, and code review capabilities, making it easier to manage software development workflows and ensure high-quality code.\n",style: TextStyle(fontSize: 15, color: Colors.black),),
                     ),
                   ],
-                 )
+                  
                  ),
-                ],
-          
+                 ),
+              ],
+
           
                 ),
-            )
+          
+                ),
+            ),
               
           ),
-        ),
     );
-  
                       
   
   
